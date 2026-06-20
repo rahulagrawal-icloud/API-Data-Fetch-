@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API fetch - Skillario</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar" aria-label="Primary">
+        <a class="navbar__brand" href="#home">
+            <span class="navbar__logo">S</span>
+            <span>Skillario</span>
+        </a>
+
+        <ul class="navbar__links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#gallery">Post</a></li>
+            <li><a href="#contact" class="navbar__cta">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="section hero" id="home">
+            <div class="section__inner hero__grid">
+                <div>
+                    <span class="eyebrow">Welcome to Skillario</span>
+                    <h1>Build a modern website that feels clear, warm, and easy to explore.</h1>
+                    <p>
+                        This home page gives your visitors a clean introduction, a short brand story,
+                        and a demo gallery organized by category so the layout feels structured and polished.
+                    </p>
+                    <div class="hero__actions">
+                        <a class="button button--primary" href="#gallery">View Gallery</a>
+                        <a class="button button--secondary" href="#about">Learn More</a>
+                    </div>
+                </div>
+
+                <div class="hero__panel" aria-label="Highlights">
+                    <div class="hero__stats">
+                        <div class="stat">
+                            <strong>12+</strong>
+                            <span>Demo projects</span>
+                        </div>
+                        <div class="stat">
+                            <strong>3</strong>
+                            <span>Categories</span>
+                        </div>
+                        <div class="stat">
+                            <strong>100%</strong>
+                            <span>Responsive</span>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h3>What this page includes</h3>
+                        <p>
+                            A homepage intro, an about section, and a category-wise gallery that you can
+                            later replace with real API-driven content.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section about" id="about">
+            <div class="section__inner">
+                <div class="section__heading">
+                    <h2>About Skillario</h2>
+                    <p>
+                        Skillario is presented as a creative digital studio here — focused on thoughtful
+                        design, simple storytelling, and easy navigation.
+                    </p>
+                </div>
+
+                <div class="about__grid">
+                    <div class="card">
+                        <h3>Our approach</h3>
+                        <p>
+                            We keep layouts focused and approachable so visitors can understand the brand
+                            quickly and move naturally through the page.
+                        </p>
+                        <ul class="feature-list">
+                            <li>Clean visual hierarchy</li>
+                            <li>Friendly, readable spacing</li>
+                            <li>Easy-to-scan sections</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h3>Why it works</h3>
+                        <p>
+                            A simple home section plus an about block and category-wise gallery gives the
+                            page enough depth without feeling crowded.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section gallery" id="gallery">
+            <div class="section__inner">
+                <div class="section__heading">
+                    <h2>Demo Posts</h2>
+                    <p>
+                        Sample gallery content grouped by category. You can swap these cards for real
+                        project images, API results, or portfolio items later.
+                    </p>
+                </div>
+
+                <div id="apiData"></div>
+
+                        
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <p id="name"></p>
+
+        <section class="section contact" id="contact">
+            <div class="section__inner">
+                <div class="section__heading">
+                    <h2>Want to expand this next?</h2>
+                    <p>
+                        We can connect these sections to real API data, add filtering for the gallery, or
+                        turn this into a full multi-page site.
+                    </p>
+                </div>
+                <div class="contact__box">
+                    <p>Ready to build the next section with live content?</p>
+                    <a class="button button--primary" href="#home">Back to Top</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
